@@ -47,6 +47,12 @@ Data retention of native WordPress session information is managed by WordPress, 
 
 Use **Tools > Export Personal Data** or **Tools > Erase Personal Data** to process a confirmed personal-data request. SessiVue participates using the user's registered WordPress email address, exporting only recent activity timestamps or deleting only the person's SessiVue activity records. Native WordPress login sessions are never removed by SessiVue's privacy eraser.
 
+== Screenshots ==
+
+1. SessiVue dashboard showing open WordPress sessions, recent admin activity, user roles and status filters.
+
+2. Privacy-focused settings with configurable permissions, inactivity threshold, refresh interval and optional activity monitoring.
+
 == Frequently Asked Questions ==
 
 = Does SessiVue show who is online right now? =
